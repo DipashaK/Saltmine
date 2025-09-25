@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "asin": "B0F9TT7Z5Q",
+    "title": "Samsung Galaxy F54 5G",
+    "price": "₹24,999",
+    "rating": 4.5,
+    "features": [
+      "Excellent camera quality",
+      "Long battery life",
+      "Smooth display"
+    ],
+    "link": "https://www.amazon.in/dp/B0F9TT7Z5Q"
+  },
+  {
+    "id": 2,
+    "asin": "B0F3X54YTF",
+    "title": "Samsung Galaxy M06 5G (Sage Green, 4GB RAM, 64GB Storage)",
+    "price": "₹7,499",
+    "rating": 3.9,
+    "features": [
+      "MediaTek Dimensity 6300 processor, AnTuTu Score 422K+",
+      "12 5G Bands with complete network support",
+      "25W Fast Charging with 5000mAh battery",
+      "50MP + 2MP rear camera, 8MP front camera"
+    ],
+    "link": "https://www.amazon.in/dp/B0F3X54YTF"
+  },
+  {
+    "id": 3,
+    "asin": "B0DLW427YG",
+    "title": "Redmi A4 5G (Sparkle Purple, 4GB RAM, 64GB Storage)",
+    "price": "₹7,499",
+    "rating": 3.9,
+    "features": [
+      "Snapdragon 4s Gen 2 5G processor",
+    "6.88in 120Hz display",
+    "5160mAh battery with 18W fast charging"
+    ],
+    "link": "https://www.amazon.in/dp/B0DLW427YG"
+  }
+]
